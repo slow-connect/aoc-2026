@@ -6,8 +6,7 @@ data = sys.stdin.read()
 
 
 def preprocessing(data):
-    data = data.split('\n')[:-1]
-    return [int(x) for x in data]
+    return [int(x) for x in data.split('\n')[:-1]]
 
 def part1(data):
     m = Counter(preprocessing(data)).most_common(3)
