@@ -6,8 +6,18 @@ Depending on the time I have, I will either write the code in nano or zed (witho
 
 I will use `aoc-tui` this year. 
 
-## Day 1
+## Day 01
 
 What I learnt today:
 
 - Collection Counter the most common method that returns all most common elements if used without an argument. 
+
+
+## Day 02
+- nothing special, but used counters again
+
+## Day 03
+
+- complex numbers for 2d position and multiplication with `-j` for clockwise pi/2 rotations.
+
+

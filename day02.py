@@ -1,9 +1,8 @@
-from random import sample
 import sys
 from collections import Counter
 
 data = sys.stdin.read()[:-1]
-# data = "rybryb"s
+# data = "rybryb"
 
 def part1(data):
     sequence = {'r': 0, 'o': 1, 'y': 2, 'g': 3, 'b': 4, 'v': 5}
