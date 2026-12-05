@@ -21,3 +21,7 @@ What I learnt today:
 - complex numbers for 2d position and multiplication with `-j` for clockwise pi/2 rotations.
 
 
+## Day 05
+
+- I expected to make as many iterations for part 2
+- Using a simple breadth first search
