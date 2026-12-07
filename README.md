@@ -25,3 +25,9 @@ What I learnt today:
 
 - I expected to make as many iterations for part 2
 - Using a simple breadth first search
+
+
+## Day 07
+
+- Sorting the  input to be used only if the 1 or 2 coordinates needed are already known
+

@@ -54,8 +54,6 @@ def part1(data):
     for l in data:
         id, loc = loc_from_data(l, locations)
         locations[id] = loc
-    # for k, v in locations.items():
-    #     print(k, v)
     answer = f"{locations['SHOVEL'][0]},{locations['SHOVEL'][1]}"
     return answer
 
@@ -66,10 +64,7 @@ def part2(data):
     for l in data:
         id, loc = loc_from_data(l, locations)
         locations[id] = loc
-    # for k, v in locations.items():
-    #     print(k, v)
-
-    return
+    return "TODO"
 
 
 print(part1(data))
